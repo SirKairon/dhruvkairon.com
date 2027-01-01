@@ -1,0 +1,9 @@
+{
+  "install": "if ! command -v php >/dev/null 2>&1; then sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq php-cli; fi && php -l forms/contact.php && if command -v node >/dev/null 2>&1; then node --check assets/js/main.js; fi",
+  "terminals": [
+    {
+      "name": "Dev Server",
+      "command": "php -S 0.0.0.0:8000"
+    }
+  ]
+}
