@@ -1,470 +1,513 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhruv Kairon</title>
+  <meta name="description" content="Dhruv Kairon — Product Manager in tech. Previously Google APM (Gemini AI Smart Glasses) and Microsoft (Dragon Copilot).">
+  <meta property="og:title" content="Dhruv Kairon">
+  <meta property="og:description" content="Building thoughtful products in tech. Previously Google & Microsoft.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dhruvkairon.com">
+  <meta name="theme-color" content="#F9F8F5">
 
-  <title>Dhruv kairon</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161615'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='16' fill='%23F9F8F5'%3Edk%3C/text%3E%3C/svg%3E">
 
-  <link rel="icon" sizes="180x180" href="https://img.icons8.com/ios-filled/50/000000/devpost.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="assets/css/style.css">
 
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
- 
-  <link href="assets/css/style.css" rel="stylesheet">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('dk-theme'); } catch (e) {}
+      var theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0A0A0B' : '#F9F8F5');
+    })();
+  </script>
 </head>
-
 <body>
+  <div class="grain" aria-hidden="true"></div>
 
- 
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
+  <!-- Minimal Top Header -->
+  <header class="topbar">
+    <button id="brand-btn" class="brand-btn" type="button" aria-label="Return home">
+      <span class="brand-arrow" aria-hidden="true">&larr;</span>
+      <span class="brand-name">Dhruv Kairon</span>
+    </button>
 
-    <nav id="navbar" class="navbar nav-menu">
-      <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#services" class="nav-link scrollto"><i class="bx bx-meteor"></i> <span>Projects</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Experience</span></a></li>
-        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-      </ul>
-    </nav>
+    <div class="topbar-right">
+      <div class="clock" aria-label="Local time in Edmonton">
+        <span class="clock-dot" aria-hidden="true"></span>
+        <span>EDMONTON</span>
+        <span class="clock-sep" aria-hidden="true">&middot;</span>
+        <time id="local-clock">--:--</time>
+      </div>
 
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle theme (T)">
+        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+      </button>
+    </div>
   </header>
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Dhruv Kairon</h1>
-      <p>I'm a <span class="typed" data-typed-items="future Product Manager, Student, Speaker"></span></p>
-      <div class="social-links">
-        <a href="https://www.instagram.com/dhruvkaironn/" class="instagram"><i class="bx bxl-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/dhruvkairon" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://www.github.com/SirKairon" class="github"><i class="bx bxl-github"></i></a>
-      </div>
-    </div>
-  </section><!-- End Hero -->
-
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>About</h2>
-          <p>Hey! My name is Dhruv Kairon and I am 21 years old. I live in Edmonton, Canada, and study Computer Science at the University of Alberta. I was recently immersed in a Product Management Internship at PLACE, I bring a dynamic blend of Product skills such as cross-functional collaboration, user research, A/B testing, etc. and a passion for innovation. At Buoyancy Works, I led the creation of an AI-powered chatbot, enhancing user engagement through personalized interactions. My core competencies lie in teamwork, interpersonal communication, and a relentless pursuit of achievement. </p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4">
-            <img src="assets/img/Dhruv HSMUNTeam-9.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <!--<li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>15 June 2003</span></li>-->
-                  <li><i class="bi bi-chevron-right"></i> <strong>University:</strong> <span>University of Alberta</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Major:</strong> <span>Computer Science Honors in Artificial Intelligence</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Resume:</strong> <span><a href = "https://drive.google.com/file/d/1aEqnARtYtlYaFkn-URT55EJo5EgCtpRK/view?usp=sharing">Click Here</a></span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>21</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>dhruvkairon@gmail.com</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Projects Section ======= -->
-    <section id="services" class="services">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Projects</h2>
-          <p></p>
-        </div>
-
-        <div class="row">
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
-            <div class="icon-box iconbox-blue">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,521.0016835830174C376.1290562159157,517.8887921683347,466.0731472004068,529.7835943286574,510.70327084640275,468.03025145048787C554.3714126377745,407.6079735673963,508.03601936045806,328.9844924480964,491.2728898941984,256.3432110539036C474.5976632858925,184.082847569629,479.9380746630129,96.60480741107993,416.23090153303,58.64404602377083C348.86323505073057,18.502131276798302,261.93793281208167,40.57373210992963,193.5410806939664,78.93577620505333C130.42746243093433,114.334589627462,98.30271207620316,179.96522072025542,76.75703585869454,249.04625023123273C51.97151888228291,328.5150500222984,13.704378332031375,421.85034740162234,66.52175969318436,486.19268352777647C119.04800174914682,550.1803526380478,217.28368757567262,524.383925680826,300,521.0016835830174"></path>
-                </svg>
-                <i class="bx bxl-dribbble"></i>
-              </div>
-              <h4><a href="https://github.com/SirKairon/Sage">Sage: The Lost Realms</a></h4>
-              <p>Founder of an intriguing level game made on Greenfoot with Java</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="zoom-in" data-aos-delay="200">
-            <div class="icon-box iconbox-orange ">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,582.0697525312426C382.5290701553225,586.8405444964366,449.9789794690241,525.3245884688669,502.5850820975895,461.55621195738473C556.606425686781,396.0723002908107,615.8543463187945,314.28637112970534,586.6730223649479,234.56875336149918C558.9533121215079,158.8439757836574,454.9685369536778,164.00468322053177,381.49747125262974,130.76875717737553C312.15926192815925,99.40240125094834,248.97055460311594,18.661163978235184,179.8680185752513,50.54337015887873C110.5421016452524,82.52863877960104,119.82277516462835,180.83849132639028,109.12597500060166,256.43424936330496C100.08760227029461,320.3096726198365,92.17705696193138,384.0621239912766,124.79988738764834,439.7174275375508C164.83382741302287,508.01625554203684,220.96474134820875,577.5009287672846,300,582.0697525312426"></path>
-                </svg>
-                <i class="bx bx-file"></i>
-              </div>
-              <h4><a href="https://www.bit.ly/what-2-eat">What2Eat</a></h4>
-              <p>What2Eat is a web application made using Flask. It allows users to enter ingredients available to them and it shows Recipes best matching their query.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="300">
-            <div class="icon-box iconbox-pink">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
-                </svg>
-                <i class="bx bx-tachometer"></i>
-              </div>
-              <h4><a href="https://scheduler-0r4v-main-qnxr6lu2aq-wm.a.run.app/">Scheduler</a></h4>
-              <p> a dynamic schedule-maker application with a nested, priority-based algorithm for efficient task management.</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="300">
-            <div class="icon-box iconbox-pink">
-              <div class="icon">
-                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
-                </svg>
-                <i class="bx bx-tachometer"></i>
-              </div>
-              <h4><a href="https://github.com/SirKairon/rizzume-hacked">Rizzume</a></h4>
-              <p> a Chrome extension that generates tailored resumes, cover letters, and interviews based on the job description</p>
-            </div>
-          </div>
-
-          
-
-        </div>
-
-      </div>
-    </section> <!-- End Projects Section -->
-
-    <section id="resume" class="resume"> <!-- Start Experience and Education Section -->
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Experience and Education</h2>
-        </div>
-
-            <h3 class="resume-title">Work Experience</h3>
-            <div class="resume-item">
-              <h4>PLACE</h4>
-              <h5>May 2024 - Aug 2024</h5>
-              <p><em>Technical Product Management Intern</em></p>
-              <p>Owned all product features, end-to-end design, and development for an internal dashboard that visualized three years of user data across all company brands that showcased past and present market and sales trends.</p>
-              <p>Authored product brief (PRD) and executive-facing roadmap, highlighting improvements on key product decisions such as sprint management, targeted marketing results, feature prioritization, and market opportunity.</p>
-              <p>Oversaw 0-1 product lifecycle of the dashboard, including scope, user research, wireframing UI/UX design, and development in React.js as the company’s sole TPM intern.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Buoyancy Works</h4>
-              <h5>Jan 2024 - Apr 2024</h5>
-              <p><em>Product Management Intern</em></p>
-              <p>Shipped AI-powered onboarding agent by collaborating cross-functionally to develop a chatbot with ChatGPT’s API, enhancing user engagement and satisfaction by 70% and reduced processing time by 40%.</p>
-              <p>Managed a team of designers and developers and led the end-to-end product delivery as the scrum leader by defining project milestones, sprint distribution, internal stakeholder presentations, and consumer impact analysis</p>
-              <p>Conducted user interviews and A/B tested in beta release increasing brand affinity. Escalated site traffic by 105%.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Bill Scanners</h4>
-              <h5>May 2023 - Aug 2023</h5>
-              <p><em>Software Engineering Intern</em></p>
-              <p>Led the development of a client-facing website using React.js to support the company-wide effort to upscale userbase, incorporating 11 new features that increased registered users by 350.</p>
-              <p>Wireframed, designed, built, and tested the new front-end during the 12-week period, achieving project milestones ahead of the deadline.</p>
-              <p>Actively participated in code reviews and shadowed senior engineering manager to gain insight into organizational processes, codebase management, and version control.</p>
-            </div>
-
-            <h3 class="resume-title">Volunteer</h3>
-            <div class="resume-item">
-              <h4>University of Alberta Debate Society</h4>
-              <h5>2022 - Present</h5>
-              <p><em>Vice President</em></p>
-              <p>Leading club contingent to success in local and international debate tournaments as a debater, judge, and organizer. Nurture and coach a new cohort of novice members as the Training head of the club.</p>
-            </div>
-            <div class="resume-item">
-              <h4>UAlberta’s High School Model United Nationsl</h4>
-              <h5>2022 - Present</h5>
-              <p><em>Chairperson - UN General Assembly (2022-23), UN Security Council (2023-24), and Historic UN Security Council (2024-25)</em></p>
-              <p>Led and moderated committees for hundreds of high school delegates across Canada during the prestigious HSMUN conferences in 2023 and 2024. Managed the proceedings, ensuring a productive and inclusive environment for diplomatic discussions. Judged and evaluated delegate performances, providing constructive feedback to encourage growth in public speaking and critical thinking skills. Guided and mentored delegates, fostering an understanding of international affairs and diplomacy through effective leadership and facilitation.</p>
-            </div>
-
-        
-
-          <div class="col-lg-6">
-            <h3 class="resume-title">Education</h3>
-            
-            <div class="resume-item">
-              <h4>University of Alberta</h4>
-              <h5>2022 - 2026</h5>
-              <h6>Honours Computer Science<h6>
-              <p><em>List of courses</em></p>
-              <ul>
-                <li>CMPUT 301: Intro to Software Engineering</li>
-                <li>CMPUT 229: Computer Organization and Architecture</li>
-                <li>ECON 101/102: Intro to Micro/Macro Economics</li>
-                <li>CMPUT 261: Intro to Artificial Intelligence</li>
-                <li>CMPUT 267: Intro to Machine Learning</li>
-                <li>CMPUT 256: Intro to Games Artificial Intelligence</li>
-                <li>CMPUT 204: Algorithms and Data Structures 1</li>
-                <li>CMPUT 291: Database and File Management Systems</li>
-                <li>CMPUT 200: Ethics in Artificial Intelligence and Data Science</li>
-                <li>CMPUT 274: Intro to Tangible Computing 1</li>
-                <li>CMPUT 275: Intro to Tangible Computing 2</li>
-                <li>CMPUT 272: Formal Systems and Logic in Computing Science</li>
-              </ul>
-            </div>
-          </div>
-
-
-        </div>
-
-      </div>
-    </section><!-- End Experience and Education Section -->
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p>Here are the list of coding languages I am proficient at!</p>
-        </div>
-
-        <div class="row skills-content">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">HTML <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">CSS <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">JavaScript <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            
-            <div class="progress">
-              <span class="skill">C <i class="val">55%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">Java <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Python <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">SQL <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            
-            <div class="progress">
-              <span class="skill">C++ <i class="val">55%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Skills Section -->
-
-
-
-       <!-- ======= Languages Section ======= -->
-    <section id="facts" class="facts">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Languages</h2>
-          <p>Here are all the languages I can speak and type!</p>
-        </div>
-
-        <div class="row">
-
-          <div class="col-lg-4 col-md-6">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <h3>English</h3>
-              <p>Fluent</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 mt-5 mt-md-0">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <h3>Hindi</h3>
-              <p>Fluent</p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <h3>French</h3>
-              <p>Beginner</p>
-            </div>
-
-          </div>
+  <main class="stage">
+    <!-- ==================== HOME DESK VIEW ==================== -->
+    <section id="view-home" class="view view-home is-active" data-view="home" aria-label="Home">
+      <div class="hero-statement">
+        <h1>
+          Building <em>thoughtful</em> products in tech. Wrapping up CS at UAlberta after spending 2026 shipping AI at <em>Google</em> and <em>Microsoft</em>.
+        </h1>
       </div>
 
-
-      </div>
-    </section><!-- End Languages Section -->
-
-
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-        </div>
-
-        <div class="row mt-1">
-
-          <div class="col-lg-4">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Edmonton, Alberta</p>
+      <div class="desk" role="list" aria-label="Explore sections">
+        <!-- 01 / about (Polaroid) -->
+        <button class="artifact-slot" data-target="about" type="button" role="listitem">
+          <div class="artifact-stage">
+            <div class="obj-polaroid" data-tilt>
+              <div class="polaroid-glare" aria-hidden="true"></div>
+              <div class="polaroid-frame">
+                <img src="assets/img/photos/panama.jpg" alt="Dhruv Kairon" loading="eager">
               </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>dhruvkairon@gmail.com</p>
-              </div>
-
+              <span class="polaroid-caption">about</span>
             </div>
+          </div>
+          <span class="artifact-label"><span class="idx">01</span> / about</span>
+        </button>
 
+        <!-- 02 / experiences (Linen Hardcover Notebook) -->
+        <button class="artifact-slot" data-target="experiences" type="button" role="listitem">
+          <div class="artifact-stage">
+            <div class="obj-notebook" data-tilt>
+              <div class="notebook-spine" aria-hidden="true"></div>
+              <div class="notebook-band" aria-hidden="true"></div>
+              <div class="notebook-content">
+                <span class="notebook-title">experiences</span>
+                <span class="notebook-year">2024&ndash;2027</span>
+              </div>
+              <div class="notebook-ribbon" aria-hidden="true"></div>
+              <div class="obj-sheen" aria-hidden="true"></div>
+            </div>
+          </div>
+          <span class="artifact-label"><span class="idx">02</span> / experiences</span>
+        </button>
+
+        <!-- 03 / projects (Layered Frosted / Smoked Glass) -->
+        <button class="artifact-slot" data-target="projects" type="button" role="listitem">
+          <div class="artifact-stage">
+            <div class="obj-glass" data-tilt>
+              <div class="glass-plane glass-plane-1" aria-hidden="true"></div>
+              <div class="glass-plane glass-plane-2" aria-hidden="true"></div>
+              <span class="glass-title">projects</span>
+              <div class="obj-sheen" aria-hidden="true"></div>
+            </div>
+          </div>
+          <span class="artifact-label"><span class="idx">03</span> / projects</span>
+        </button>
+
+        <!-- 04 / contact (Letterpress Folio / Calling Card) -->
+        <button class="artifact-slot" data-target="contact" type="button" role="listitem">
+          <div class="artifact-stage">
+            <div class="obj-folio" data-tilt>
+              <div class="folio-spine" aria-hidden="true"></div>
+              <div class="folio-accent" aria-hidden="true"></div>
+              <div class="folio-flap" aria-hidden="true"></div>
+              <div class="folio-content">
+                <span class="folio-title">contact</span>
+                <span class="folio-monogram">dk.</span>
+              </div>
+              <div class="obj-sheen" aria-hidden="true"></div>
+            </div>
+          </div>
+          <span class="artifact-label"><span class="idx">04</span> / contact</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT VIEW ==================== -->
+    <section id="view-about" class="view view-inner" data-view="about" aria-label="About" hidden>
+      <div class="inner-col">
+        <p class="eyebrow stagger">Not a cover letter.</p>
+        <h2 class="inner-title stagger">About</h2>
+
+        <div class="about-layout stagger">
+          <div class="about-copy">
+            <p>
+              Hey, I&rsquo;m Dhruv. Finishing up Computer Science (AI) at the University of Alberta in Edmonton, where eight months of winter builds character &mdash; allegedly.
+            </p>
+            <p>
+              Spent 2026 hopping between the Bay Area and Seattle doing product at Google and Microsoft. Turns out spending years arguing at university debate tournaments was weirdly solid training for product reviews.
+            </p>
+            <p>
+              Off the clock, I&rsquo;m usually hunting down good food, escaping to somewhere warmer, or starting a side project I&rsquo;ll rename three times before shipping.
+            </p>
           </div>
 
-          <div class="col-lg-8 mt-5 mt-lg-0">
+          <div class="photo-deck-wrap">
+            <button id="photo-deck" class="photo-deck" type="button" aria-label="Cycle candid photos">
+              <!-- Cards populated & managed by JS for smooth shuffling -->
+            </button>
+            <span class="deck-hint" id="deck-hint">click photo &middot; 1 / 4</span>
+          </div>
+        </div>
 
-            <form name = "contact" id = "contact-form" method="post" class = "php-email-form" action="/success" netlify>
-              <div class="row">
-                <div class="col-md-6 form-group">
-                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
-                </div>
-                <div class="col-md-6 form-group mt-3 mt-md-0">
-                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+        <hr class="hairline stagger">
+
+        <dl class="quiet-meta stagger">
+          <div class="quiet-meta-row">
+            <dt>Currently</dt>
+            <dd>Final semester at UAlberta &middot; figuring out what&rsquo;s next in 2027</dd>
+          </div>
+          <div class="quiet-meta-row">
+            <dt>Soft spots</dt>
+            <dd>Low-latency interfaces, voice &amp; ambient AI, good espresso, late flights</dd>
+          </div>
+          <div class="quiet-meta-row">
+            <dt>Elsewhere</dt>
+            <dd>
+              <a href="https://www.linkedin.com/in/dhruvkairon/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span class="dot-sep">&middot;</span>
+              <a href="https://www.instagram.com/dhruvkaironn/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <span class="dot-sep">&middot;</span>
+              <a href="assets/Dhruv_Kairon_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCES VIEW ==================== -->
+    <section id="view-experiences" class="view view-inner" data-view="experiences" aria-label="Experiences" hidden>
+      <div class="inner-col">
+        <p class="eyebrow stagger">Places I&rsquo;ve shipped, broken prototypes, and learned fast.</p>
+        <h2 class="inner-title stagger">Experiences</h2>
+
+        <div class="list-section stagger">
+          <h3 class="list-label">Work</h3>
+          <div class="quiet-list" data-accordion-list>
+            <div class="quiet-item">
+              <button class="quiet-row" type="button" aria-expanded="false">
+                <span class="row-main">
+                  <span class="row-title">Microsoft</span>
+                  <span class="row-sub">Technical Program Manager Intern &middot; Dragon Copilot</span>
+                </span>
+                <span class="row-right">
+                  <span class="row-date">Fall 2026</span>
+                  <span class="row-plus" aria-hidden="true">+</span>
+                </span>
+              </button>
+              <div class="quiet-detail">
+                <div class="quiet-detail-inner">
+                  <p>Redmond, WA &mdash; Synthesized a 267-nurse study into a 4-pillar nursing AI strategy for Microsoft 365 Copilot, then shipped 4 iterative live prototypes automating clinical documentation, shift awareness, and Teams care coordination.</p>
                 </div>
               </div>
-              <div class="form-group mt-3">
-                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div>
-              <div class="form-group mt-3">
-                <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
+            </div>
 
+            <div class="quiet-item">
+              <button class="quiet-row" type="button" aria-expanded="false">
+                <span class="row-main">
+                  <span class="row-title">Google</span>
+                  <span class="row-sub">Associate Product Manager Intern &middot; Intelligent Eyewear</span>
+                </span>
+                <span class="row-right">
+                  <span class="row-date">Summer 2026</span>
+                  <span class="row-plus" aria-hidden="true">+</span>
+                </span>
+              </button>
+              <div class="quiet-detail">
+                <div class="quiet-detail-inner">
+                  <p>San Jose, CA &mdash; Shaped Gemini audio on Google&rsquo;s AI smart glasses (with Gentle Monster &amp; Warby Parker). Shipped Song Search 0&rarr;1 as the first ambient audio feature with 0% eval regression, led a &le;50ms hearing accessibility prototype, and scoped Natural Invocation.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiet-item">
+              <button class="quiet-row" type="button" aria-expanded="false">
+                <span class="row-main">
+                  <span class="row-title">Dayforce</span>
+                  <span class="row-sub">Technical Product Manager Intern &middot; Dayforce Studio</span>
+                </span>
+                <span class="row-right">
+                  <span class="row-date">2025</span>
+                  <span class="row-plus" aria-hidden="true">+</span>
+                </span>
+              </button>
+              <div class="quiet-detail">
+                <div class="quiet-detail-inner">
+                  <p>Toronto, ON &mdash; Defined end-to-end AI agent product strategy for Dayforce Studio (cutting build time by 85% and cost by 97%), authored a 35+ rule Validations Catalogue, and led Alpha discovery with 10 charter enterprises (75k+ employees).</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiet-item">
+              <button class="quiet-row" type="button" aria-expanded="false">
+                <span class="row-main">
+                  <span class="row-title">PLACE</span>
+                  <span class="row-sub">Technical Product Manager Intern</span>
+                </span>
+                <span class="row-right">
+                  <span class="row-date">Summer 2024</span>
+                  <span class="row-plus" aria-hidden="true">+</span>
+                </span>
+              </button>
+              <div class="quiet-detail">
+                <div class="quiet-detail-inner">
+                  <p>Edmonton, AB &mdash; Owned 0&rarr;1 product, UI/UX, and React development for an internal executive analytics dashboard unifying three years of cross-brand sales and market trends.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiet-item">
+              <button class="quiet-row" type="button" aria-expanded="false">
+                <span class="row-main">
+                  <span class="row-title">Buoyancy Works</span>
+                  <span class="row-sub">Product Manager Intern</span>
+                </span>
+                <span class="row-right">
+                  <span class="row-date">Winter 2024</span>
+                  <span class="row-plus" aria-hidden="true">+</span>
+                </span>
+              </button>
+              <div class="quiet-detail">
+                <div class="quiet-detail-inner">
+                  <p>Edmonton, AB &mdash; Shipped an AI-powered onboarding agent with UX and engineering using OpenAI&rsquo;s API, lifting engagement &amp; satisfaction by 70% and cutting processing time by 40%.</p>
+                </div>
+              </div>
+            </div>
           </div>
-
         </div>
 
+        <div class="list-section stagger">
+          <h3 class="list-label">Campus &amp; Community</h3>
+          <div class="quiet-list">
+            <div class="quiet-static-row">
+              <span class="row-main">
+                <span class="row-title">University of Alberta</span>
+                <span class="row-sub">B.S. Computer Science (AI) &middot; Dean&rsquo;s Honor Roll &middot; BTMC Gold</span>
+              </span>
+              <span class="row-date">2022&ndash;2027</span>
+            </div>
+            <div class="quiet-static-row">
+              <span class="row-main">
+                <span class="row-title">UAlberta Debate Society</span>
+                <span class="row-sub">Vice President &amp; Coach</span>
+              </span>
+              <span class="row-date">2022&ndash;2026</span>
+            </div>
+            <div class="quiet-static-row">
+              <span class="row-main">
+                <span class="row-title">High School Model UN</span>
+                <span class="row-sub">Chairperson &mdash; UNGA, UNSC, Historic UNSC</span>
+              </span>
+              <span class="row-date">2022&ndash;2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-foot stagger">
+          <a class="inline-cta" href="assets/Dhruv_Kairon_Resume.pdf" target="_blank" rel="noopener noreferrer">
+            Open full resume PDF <span aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
-   </main>
+    <!-- ==================== PROJECTS VIEW ==================== -->
+    <section id="view-projects" class="view view-inner" data-view="projects" aria-label="Projects" hidden>
+      <div class="inner-col">
+        <p class="eyebrow stagger">Side quests, hackathons, and things built out of curiosity.</p>
+        <h2 class="inner-title stagger">Projects</h2>
 
-   <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <h3>Dhruv Kairon</h3>
-      
-      <div class="social-links">
-        <a href="https://www.instagram.com/dhruvkaironn/" class="instagram"><i class="bx bxl-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/dhruvkairon" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://www.github.com/SirKairon" class="github"><i class="bx bxl-github"></i></a>
+        <div class="quiet-list stagger">
+          <a class="quiet-link-row" href="https://github.com/SirKairon/rizzume-hacked" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">Rizzume</span>
+              <span class="row-sub">Chrome extension that tailors resumes, cover letters, and interview prep straight from any job post.</span>
+            </span>
+            <span class="row-right">
+              <span class="row-date">Chrome &middot; AI</span>
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+
+          <a class="quiet-link-row" href="https://scheduler-0r4v-main-qnxr6lu2aq-wm.a.run.app/" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">Scheduler</span>
+              <span class="row-sub">Dynamic schedule-maker powered by a nested priority algorithm for ruthless time-blocking.</span>
+            </span>
+            <span class="row-right">
+              <span class="row-date">Web App</span>
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+
+          <a class="quiet-link-row" href="https://www.bit.ly/what-2-eat" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">What2Eat</span>
+              <span class="row-sub">Flask app that turns whatever random ingredients are left in your fridge into real recipes.</span>
+            </span>
+            <span class="row-right">
+              <span class="row-date">Python &middot; Flask</span>
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+
+          <a class="quiet-link-row" href="https://github.com/SirKairon/Sage" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">Sage: The Lost Realms</span>
+              <span class="row-sub">Multi-level Java game built in Greenfoot &mdash; where the obsession with building started.</span>
+            </span>
+            <span class="row-right">
+              <span class="row-date">Java</span>
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+        </div>
+
+        <p class="quiet-note stagger">
+          More experiments brewing in 2027.
+        </p>
       </div>
-    </div>
-  </footer><!-- End Footer -->
+    </section>
 
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <!-- ==================== CONTACT VIEW ==================== -->
+    <section id="view-contact" class="view view-inner" data-view="contact" aria-label="Contact" hidden>
+      <div class="inner-col">
+        <p class="eyebrow stagger">No contact forms that vanish into a void.</p>
+        <h2 class="inner-title stagger">Contact</h2>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-<!--   <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/php-email-form/contact.js"></script> -->
-  <script src="assets/vendor/purecounter/purecounter.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+        <p class="contact-lead stagger">
+          Always down to talk product, AI, smart hardware, or grab coffee if we&rsquo;re in the same city.
+        </p>
 
-  <!-- Template Main JS File -->
+        <div class="quiet-list stagger">
+          <button id="copy-email-row" class="quiet-link-row" type="button" data-email="dhruvkairon@gmail.com">
+            <span class="row-main">
+              <span class="row-title">Email</span>
+              <span class="row-sub">dhruvkairon@gmail.com</span>
+            </span>
+            <span class="row-right">
+              <span class="row-badge" id="copy-badge">Copy</span>
+            </span>
+          </button>
+
+          <a class="quiet-link-row" href="https://www.linkedin.com/in/dhruvkairon/" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">LinkedIn</span>
+              <span class="row-sub">linkedin.com/in/dhruvkairon</span>
+            </span>
+            <span class="row-right">
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+
+          <a class="quiet-link-row" href="https://www.instagram.com/dhruvkaironn/" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">Instagram</span>
+              <span class="row-sub">@dhruvkaironn</span>
+            </span>
+            <span class="row-right">
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+
+          <a class="quiet-link-row" href="assets/Dhruv_Kairon_Resume.pdf" target="_blank" rel="noopener noreferrer">
+            <span class="row-main">
+              <span class="row-title">Resume</span>
+              <span class="row-sub">Dhruv_Kairon_Resume.pdf</span>
+            </span>
+            <span class="row-right">
+              <span class="row-ext" aria-hidden="true">&nearr;</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Frosted Glass Dock -->
+  <nav class="dock" aria-label="Primary navigation">
+    <button class="dock-item is-active" data-target="home" type="button" aria-label="Home">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5L12 3l9 7.5"/>
+        <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+      </svg>
+      <span class="dock-tip">Home</span>
+    </button>
+
+    <button class="dock-item" data-target="about" type="button" aria-label="About">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="8" r="4"/>
+        <path d="M5 20a7 7 0 0 1 14 0"/>
+      </svg>
+      <span class="dock-tip">About</span>
+    </button>
+
+    <button class="dock-item" data-target="experiences" type="button" aria-label="Experiences">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+      </svg>
+      <span class="dock-tip">Experiences</span>
+    </button>
+
+    <button class="dock-item" data-target="projects" type="button" aria-label="Projects">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M2 12l10 5 10-5"/>
+      </svg>
+      <span class="dock-tip">Projects</span>
+    </button>
+
+    <button class="dock-item" data-target="contact" type="button" aria-label="Contact">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="m3 7 9 6 9-6"/>
+      </svg>
+      <span class="dock-tip">Contact</span>
+    </button>
+
+    <span class="dock-divider" aria-hidden="true"></span>
+
+    <a class="dock-item" href="https://www.linkedin.com/in/dhruvkairon/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/>
+        <circle cx="4" cy="4" r="2"/>
+      </svg>
+      <span class="dock-tip">LinkedIn</span>
+    </a>
+
+    <a class="dock-item" href="https://www.instagram.com/dhruvkaironn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="dock-tip">Instagram</span>
+    </a>
+
+    <a class="dock-item" href="assets/Dhruv_Kairon_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume PDF">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+        <polyline points="14 2 14 8 20 8"/>
+        <line x1="9" y1="13" x2="15" y2="13"/>
+        <line x1="9" y1="17" x2="13" y2="17"/>
+      </svg>
+      <span class="dock-tip">Resume</span>
+    </a>
+  </nav>
+
   <script src="assets/js/main.js"></script>
-  
-
 </body>
-
 </html>
-
-
-
